@@ -106,7 +106,7 @@ div#container {
 	min-height: 595px;
 }
 
-div.inner {
+div#container > div {
 	margin: auto;
 	width: min(620px, 94%);
 }
