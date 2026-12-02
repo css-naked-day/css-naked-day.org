@@ -5,6 +5,4 @@ display = "CSS Naked Day"
 
 [[websites]]
 url = "https://css-naked-day.org/"
-years = [
-	2026,
-]
+years = [ 2026 ]

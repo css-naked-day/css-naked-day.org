@@ -12,7 +12,10 @@ years = [ 2024 ]
 homeURL = true
 title = "Villa Pirorum"
 url = "https://villepreux.net/"
-years = [ 2025, 2026 ]
+years = [
+	2025,
+	2026
+]
 
 # Accounts
 

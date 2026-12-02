@@ -24,9 +24,7 @@ years = [
 [[websites]]
 url = "https://worlds-highest-website.com/"
 title = "The World’s Highest Website"
-years = [
-	2021,
-]
+years = [ 2021 ]
 
 # Accounts
 

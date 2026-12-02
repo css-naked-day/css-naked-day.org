@@ -1,10 +1,16 @@
 import js from '@eslint/js';
 import globals from 'globals';
-import { defineConfig } from 'eslint/config';
+import { defineConfig, globalIgnores } from 'eslint/config';
 import stylistic from '@stylistic/eslint-plugin';
 import eslintPluginToml from 'eslint-plugin-toml';
 
 export default defineConfig([
+	globalIgnores([
+		'_site/',
+		// Third-party script, kept as published
+		'_assets/public/tools/200ok-css-naked-day-javascript.js',
+	]),
+
 	{
 		files: ['**/*.{js,mjs,cjs}'],
 		plugins: {
@@ -25,7 +31,7 @@ export default defineConfig([
 	{
 		rules: {
 			'toml/indent': ['error', 'tab'],
-			'toml/key-spacing': ['warn', {'align': 'equal'}],
+			'toml/key-spacing': 'warn',
 		}
 	},
 ]);

@@ -5,5 +5,8 @@ display = "translucide.net"
 [[websites]]
 url = "https://translucide.net/"
 title = "translucide.net"
-years = [ 2025, 2026 ]
+years = [
+	2025,
+	2026
+]
 

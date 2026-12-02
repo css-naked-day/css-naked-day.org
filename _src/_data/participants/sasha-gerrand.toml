@@ -5,4 +5,8 @@ display = "Sasha Gerrand"
 [[websites]]
 url = "http://sasha.gerrand.id.au/"
 title = "Sasha Gerrand"
-years = [ 2009, 2010, 2011 ]
+years = [
+	2009,
+	2010,
+	2011
+]
