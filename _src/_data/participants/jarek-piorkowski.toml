@@ -5,5 +5,8 @@ display = "Jarek Piórkowski"
 [[websites]]
 url = "https://piorkowski.ca/"
 title = "Jarek Piórkowski"
-years = [ 2025, 2026 ]
+years = [
+	2025,
+	2026
+]
 

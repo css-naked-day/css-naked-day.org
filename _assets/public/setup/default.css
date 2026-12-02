@@ -126,10 +126,6 @@ h3 {
 	font-size: 18px;
 }
 
-:is(h2, h3) a {
-	text-decoration: none;
-}
-
 ul,
 ol {
 	list-style-position: inside;
@@ -173,8 +169,8 @@ strong,
 	font-weight: bold;
 }
 
-cite {
-	font-style: normal;
+del {
+	text-decoration: none;
 }
 
 code {

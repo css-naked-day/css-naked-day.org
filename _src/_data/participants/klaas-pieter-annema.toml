@@ -5,7 +5,10 @@ display = "Klaas Pieter Annema"
 [[websites]]
 url = "https://annema.me/"
 title = "Klaas Pieter Annema"
-years = [ 2025, 2026 ]
+years = [
+	2025,
+	2026
+]
 
 [[accounts]]
 type = "Mastodon"
