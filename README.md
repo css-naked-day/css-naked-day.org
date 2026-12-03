@@ -2,9 +2,9 @@
 
 “Show off your semantic `<body>`”: [_April 9 is CSS Naked Day!_](https://css-naked-day.org/)
 
-If you’re participating, add or update a [file in participants](https://github.com/css-naked-day/css-naked-day.org/tree/main/_src/_data/participants)!
+If you’re participating, add or update a [file in the participants directory](https://github.com/css-naked-day/css-naked-day.org/tree/main/_src/_data/participants)!
 
-If you have been participating and are not listed, feel free to make a pull request and give us reasonable clues. A link to [an archive URL documenting your participation](https://web.archive.org/) is ideal, but you might also point to articles or online mentions of your participation.
+If you have participated and are not listed, add yourself via a pull request and provide us with some context. A link to [an Internet Archive URL documenting your participation](https://web.archive.org/) would be ideal, but you can also point to articles or online mentions of your participation.
 
 Welcome to CSS Naked Day!
 
