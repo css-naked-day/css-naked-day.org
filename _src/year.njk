@@ -53,7 +53,13 @@ permalink: /{{ year | slugify }}.html
 
 {% if year === globals.yearCurrent %}
 	<p>
-		Feel free to
-		<a href="https://github.com/css-naked-day/css-naked-day.org/new/main/?filename=_src/_data/participants/my-name.toml&value=display%20%3D%20%22MY%20NAME%22%0A%0A%23%20Websites%0A%23%20------------------------------------------------------------------------------%0A%0A%5B%5Bwebsites%5D%5D%0Aurl%20%3D%20%22URL_OF_MY_WEBSITE%22%0Ayears%20%3D%20%5B%20{{ year }}%20%5D">add yours</a>!
+		{% if globals.isBeforeNakedDay %}
+			Planning to participate?
+		{% elif globals.isNakedDay %}
+			Participating?
+		{% else %}
+			Participated?
+		{% endif %}
+		<a href="https://github.com/css-naked-day/css-naked-day.org/tree/main/_src/_data/participants">Update</a> or <a href="https://github.com/css-naked-day/css-naked-day.org/new/main/?filename=_src/_data/participants/my-name.toml&value=display%20%3D%20%22MY%20NAME%22%0A%0A%23%20Websites%0A%23%20------------------------------------------------------------------------------%0A%0A%5B%5Bwebsites%5D%5D%0Aurl%20%3D%20%22URL_OF_MY_WEBSITE%22%0Ayears%20%3D%20%5B%20{{ year }}%20%5D">add your site</a>!
 	</p>
 {% endif %}
