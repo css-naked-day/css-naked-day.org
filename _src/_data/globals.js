@@ -7,5 +7,6 @@ export default {
 	websiteName: 'CSS Naked Day',
 	yearStart: 2006,
 	yearCurrent,
+	isBeforeNakedDay: now < cssndStart,
 	isNakedDay: now >= cssndStart && now < cssndEnd,
 }
