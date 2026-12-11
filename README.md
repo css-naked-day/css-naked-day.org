@@ -1,27 +1,25 @@
 # CSS Naked Day
 
-“Show off your semantic `<body>`”: [_April 9 is CSS Naked Day!_](https://css-naked-day.org/)
+[**April 9 is CSS Naked Day**](https://css-naked-day.org/): Show off your semantic `<body>`!
 
 If you’re participating, add or update a [file in the participants directory](https://github.com/css-naked-day/css-naked-day.org/tree/main/_src/_data/participants)!
 
 If you have participated and are not listed, add yourself via a pull request and provide us with some context. A link to [an Internet Archive URL documenting your participation](https://web.archive.org/) would be ideal, but you can also point to articles or online mentions of your participation.
 
-Welcome to CSS Naked Day!
-
 ## Data structure
 
-We are using **one file per website owner**, with your websites and participating years in the same file! Simply add years or websites as they come.
+We’re working with _one file per website owner_, with your websites and participating years in the same file. This allows adding years or websites as they come.
 
-We are using [Toml configuration files](https://toml.io/) to structure data. Here are examples of configurations:
+To structure data, we’re using [Toml configuration files](https://toml.io/). Here are examples of configurations:
 
 ### Bare minimum
 
-The following will show as “_[css-naked-day.org][]_”:
+The following will show as “_[example.com][]_”:
 
 ```toml
 [[websites]]
-url = "https://css-naked-day.org/"
-years = [ 2006, 2010 ]
+url = "https://example.com/"
+years = [ 2006, 2026 ]
 ```
 
 ### With a display name
@@ -56,7 +54,7 @@ years = [ 2006, 2010 ]
 The following will show as:
 
 * “_[Naked Days Corp][]_” in 2006,
-* “_Naked Days Corp: [CSS Naked Day][] & [JS Naked Day][]_” in 2008,
+* “_Naked Days Corp: [CSS Naked Day][], [JS Naked Day][]_” in 2008,
 * “_[Naked Days Corp][JS Naked Day]_” in 2010:
 
 ```toml
@@ -78,7 +76,7 @@ Adding `homeURL = true` on a website will only merge this one with your _display
 The following will show as:
 
 * “_[Naked Days Corp][]_” in 2006,
-* “_Naked Days Corp: [CSS Naked Day][] & [JS Naked Day][]_” in 2008,
+* “_Naked Days Corp: [CSS Naked Day][], [JS Naked Day][]_” in 2008,
 * “_Naked Days Corp: [JS Naked Day][]_” in 2010:
 
 ```toml
@@ -98,9 +96,9 @@ years = [ 2008, 2010 ]
 
 ### Advanced formatting
 
-By default, more than one entry will be listed as “_`display`: [website1](https://example.com/), [website2](https://example.com/) & [website3](https://example.com/)_”. [Tom Hazledine’s config file](https://github.com/css-naked-day/css-naked-day.org/blob/430c7d632bddd5d4fb1a17799ac5fc45cee49fab/_src/_data/participants/tom-hazledine.toml#L14-L16) is a good example of a more free-flow writing of entries.
+By default, more than one entry will be listed as “_`display`: [website1](https://example.com/), [website2](https://example.com/), [website3](https://example.com/)_”.
 
-His websites will appear as “_Tom Hazledine: [tomhazledine.com](https://tomhazledine.com/) (some of which is [always naked](https://tomhazledine.com/css-naked-day/))_”
+[Tom Hazledine’s config file](https://github.com/css-naked-day/css-naked-day.org/blob/430c7d632bddd5d4fb1a17799ac5fc45cee49fab/_src/_data/participants/tom-hazledine.toml#L14-L16) is a good example of free-format participation: His entry appears as “_Tom Hazledine: [tomhazledine.com](https://tomhazledine.com/) (some of which is [always naked](https://tomhazledine.com/css-naked-day/))_”
 
 ---
 
