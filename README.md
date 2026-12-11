@@ -14,7 +14,7 @@ To structure data, we’re using [Toml configuration files](https://toml.io/). H
 
 ### Bare minimum
 
-The following will show as “_[example.com][]_”:
+Without a display name, a single website is listed by its domain (or its `title`, if set). The following will show as “_[example.com](https://example.com/)_”:
 
 ```toml
 [[websites]]
@@ -24,7 +24,9 @@ years = [ 2006, 2026 ]
 
 ### With a display name
 
-The following will show as “_[Naked Days Corp][]_”:
+We recommend setting a display name if you have multiple websites, as the name of your file is used otherwise.
+
+The following will show as “_[Naked Days Corp](https://css-naked-day.org/)_”:
 
 ```toml
 display = "Naked Days Corp"
@@ -38,7 +40,7 @@ years = [ 2006, 2010 ]
 
 If you add `homeURL = false` to a website, the URL will not apply to your _display_ name.
 
-The following will show as “_Naked Days Corp: [css-naked-day.org][]_” instead of “_[Naked Days Corp][]_”.
+The following will show as “_Naked Days Corp: [css-naked-day.org](https://css-naked-day.org/)_” instead of “_[Naked Days Corp](https://css-naked-day.org/)_”.
 
 ```toml
 display = "Naked Days Corp"
@@ -53,9 +55,9 @@ years = [ 2006, 2010 ]
 
 The following will show as:
 
-* “_[Naked Days Corp][]_” in 2006,
-* “_Naked Days Corp: [CSS Naked Day][], [JS Naked Day][]_” in 2008,
-* “_[Naked Days Corp][JS Naked Day]_” in 2010:
+* “_[Naked Days Corp](https://css-naked-day.org/)_” in 2006,
+* “_Naked Days Corp: [CSS Naked Day](https://css-naked-day.org/), [JS Naked Day](https://js-naked-day.org/)_” in 2008,
+* “_[Naked Days Corp](https://js-naked-day.org/)_” in 2010:
 
 ```toml
 display = "Naked Days Corp"
@@ -75,9 +77,9 @@ Adding `homeURL = true` on a website will only merge this one with your _display
 
 The following will show as:
 
-* “_[Naked Days Corp][]_” in 2006,
-* “_Naked Days Corp: [CSS Naked Day][], [JS Naked Day][]_” in 2008,
-* “_Naked Days Corp: [JS Naked Day][]_” in 2010:
+* “_[Naked Days Corp](https://css-naked-day.org/)_” in 2006,
+* “_Naked Days Corp: [CSS Naked Day](https://css-naked-day.org/), [JS Naked Day](https://js-naked-day.org/)_” in 2008,
+* “_Naked Days Corp: [JS Naked Day](https://js-naked-day.org/)_” in 2010:
 
 ```toml
 display = "Naked Days Corp"
@@ -148,8 +150,3 @@ npm run build
 ```bash
 npm run dev
 ```
-
-[css-naked-day.org]: https://css-naked-day.org/
-[Naked Days Corp]: https://css-naked-day.org/
-[CSS Naked Day]: https://css-naked-day.org/
-[JS Naked Day]: https://js-naked-day.org/

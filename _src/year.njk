@@ -42,7 +42,7 @@ permalink: /{{ year | slugify }}.html
 
 		<li>
 			{%- if participant | mergeNameWithURL(websitesForYear) -%}
-				{% linkNoSpam filename | getParticipantDisplayName, websitesForYear[0] %}
+				{% linkNoSpam filename | getParticipantDisplayName(websitesForYear[0]), websitesForYear[0] %}
 			{%- else -%}
 				{{- filename | getParticipantDisplayName }}:
 				{% formatWebsitesForYear websitesForYear -%}

@@ -29,10 +29,19 @@ export default function (eleventyConfig) {
 
 	// Global data filters
 
-	eleventyConfig.addFilter('getParticipantDisplayName', function(filename) {
+	/**
+	 * Get the participant’s display name.
+	 * Falls back to the title or domain of the given website, or else to the file name.
+	 *
+	 * @param  {string} filename  - Participant file name, without extension
+	 * @param  {Object} [website] - {url, [title]}, if it is the only one listed
+	 * @return {string}           - Display name
+	 */
+	eleventyConfig.addFilter('getParticipantDisplayName', function(filename, website) {
 		const participant = this.ctx.participants[filename];
+		const fallback = website ? eleventyConfig.getFilter('getSiteTitle')(website) : filename;
 
-		return participant.display ?? filename;
+		return participant.display ?? fallback;
 	});
 
 	eleventyConfig.addFilter('getParticipantWebsitesForYear', function(participant, year) {
