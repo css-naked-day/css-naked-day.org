@@ -10,13 +10,15 @@ description: "Promoting web standards all declarations at a time"
 
 <p>Join us every April 9 and go nude on the Web!</p>
 
-<!-- <h3 id="design">Where did the design go?</h3>
+{% if globals.isNakedDay %}
+<h3 id="design">Where did the design go?</h3>
 
-<p>The website you just came from is not broken—its owner has decided to participate in CSS Naked Day! CSS Naked Day is an event that is held once per year to celebrate well-crafted web pages. The website you come from will be back to its normal state tomorrow.</p>
+<p>The website you just came from is not broken—its owner has decided to participate in CSS Naked Day! CSS Naked Day is an event that is held once per year to celebrate well-crafted web pages. The website you come from will be back to its normal state soon.</p>
 
-<h3 id="meaning">What does that mean?</h3> -->
+<h3 id="meaning">What does that mean?</h3>
+{% endif %}
 
-<p>The idea behind CSS Naked Day is to promote web standards. This includes proper use of HTML, semantic markup, a good hierarchy structure, and, of course, a good old play on words. What better way to show this than by dropping all CSS? In the words of 2006, it’s time to show off your <code>&lt;body&gt;</code>.</p>
+<p>The idea behind CSS Naked Day is to promote web standards—this means proper use of HTML, according to the semantics of HTML elements and HTML best practices. There’s no better way to show this than by dropping all CSS, so in the words of 2006: It’s time to show off your <code>&lt;body&gt;</code>.</p>
 
 <h3 id="editions">CSS Naked Day editions</h3>
 
@@ -36,13 +38,13 @@ description: "Promoting web standards all declarations at a time"
 
 <p>On April 9, remove all CSS from your website, stripping it entirely of its design.</p>
 
-<p>You can link to this page to explain to your visitors why your website went naked.</p>
+<p>Then, consider <a href="#messaging">linking to this page</a> to explain to your visitors why your website went naked.</p>
 
-<p>When you participate, <a href="https://github.com/css-naked-day/css-naked-day.org">add or update your site’s file</a> (or <a href="https://github.com/css-naked-day/css-naked-day.org/issues/new">open an issue</a>) so that it’s featured on this website.</p>
+<p>And, <a href="https://github.com/css-naked-day/css-naked-day.org">add or update your site’s file</a> (or <a href="https://github.com/css-naked-day/css-naked-day.org/issues/new">open an issue</a>) so that it’s featured on this website.</p>
 
 <h3 id="strip">Don’t think, just strip</h3>
 
-<p>Participants have shared their methods over the years. Here’s a list of <a href="/strip">code snippets and tools to participate</a>!</p>
+<p>Participants have shared various methods to make participation easier: Check out <a href="/strip">code snippets and tools to participate</a>!</p>
 
 <h3 id="timespan">How long is a day?</h3>
 
@@ -54,7 +56,7 @@ description: "Promoting web standards all declarations at a time"
 
 <p>For people visiting your website, it may be surprising to see your site naked. To limit confusion and any impact on your traffic, we recommend you add a small notification at the top of your site, like:</p>
 
-<pre><code>&lt;p&gt;My Site is celebrating &lt;a href="https://css-naked-day.org/"&gt;CSS Naked Day&lt;/a&gt;!&lt;/p&gt;</code></pre>
+<pre><code>&lt;p&gt;My site is celebrating &lt;a href="https://css-naked-day.org/"&gt;CSS Naked Day&lt;/a&gt;!&lt;/p&gt;</code></pre>
 
 <p>This gives people some context and is also a nice way to spread the word. Of course, you can make the message your own.</p>
 

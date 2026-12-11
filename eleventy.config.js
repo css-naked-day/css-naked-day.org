@@ -106,7 +106,7 @@ export default function (eleventyConfig) {
 	});
 
 	/**
-	 * Format websites as _website 1, website 2 & website 3_ by default.
+	 * Format websites as _website 1, website 2, website 3_ by default.
 	 * Use separator, prefix or suffix properties otherwise.
 	 *
 	 * @param  {array} websites - {url, [title], [prefix], [suffix], [separator], years[]}[]
@@ -117,16 +117,11 @@ export default function (eleventyConfig) {
 
 		for(const website of websites) {
 			const title  = eleventyConfig.getFilter('getSiteTitle')(website);
-			const link   = eleventyConfig.getShortcode('linkNoSpam')(title, website);;
+			const link   = eleventyConfig.getShortcode('linkNoSpam')(title, website);
 			const prefix = website.prefix ?? '';
 			const suffix = website.suffix ?? '';
 
-			let loopIndex = websites.indexOf(website);
-			let separator = '';
-
-			if (loopIndex > 0 && website.separator === undefined) {
-				separator = loopIndex > 1 ? ' & ' : ', ';
-			}
+			const separator = output ? website.separator ?? ', ' : '';
 
 			output += `${separator}${prefix}${link}${suffix}`;
 		}
