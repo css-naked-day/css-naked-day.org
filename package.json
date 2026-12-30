@@ -30,7 +30,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-toml": "^1.5.1",
     "globals": "^17.15.0",
-    "html-minifier": "^5.5.3",
+    "html-minifier": "^5.7.0",
     "regexp.escape": "^2.0.1"
   }
 }
